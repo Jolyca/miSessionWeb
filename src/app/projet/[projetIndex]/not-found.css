@@ -1,0 +1,14 @@
+body, html {
+  height: 100%; 
+  margin: 0;
+
+}
+
+.notFound {
+  display: flex;
+  justify-content: center; 
+  align-items: center;     
+  height: 100vh; 
+  color: var(--gris);   
+  background-color: var(--orange);       
+}

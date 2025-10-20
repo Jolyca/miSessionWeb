@@ -1,0 +1,45 @@
+.ProjetPage {
+    display: flex;
+    justify-content: center;
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin: 25px;
+}
+
+.projet_titre {
+
+}
+
+.projet_img {
+    
+}
+
+.galerie {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin: 25px;
+}
+
+.galerie img {
+    width: 800px;
+    border-radius: 25px;
+}
+
+.description {
+    width: 600px;
+}
+
+@media (max-width: 900px) {
+  .ProjetPage {
+    grid-template-columns: 1fr;
+  }
+
+  .projet_titre, .description, .projet_img {
+    grid-column: 1;
+  }
+}

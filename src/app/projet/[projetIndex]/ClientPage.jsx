@@ -17,15 +17,17 @@ const ClientPage = ({ images, titre, description }) => {
 
   return (
     <div className="ProjetPage">
-      <h1 ref={titreRef}>{titre}</h1>
       <div className="projet_img" ref={imgRef}>
         <div className="galerie">
-          {images.map(({url}) => (
-          <img src={url} alt={`Photo de ${titre}`} />
+          {images.map(({url}, i) => (
+          <img key={i} src={url} alt={`Photo de ${titre}`} />
           ))}
         </div>
       </div>
-      <p ref={descRef}>{description}</p>
+      <div className="info">
+      <h1 className="projet_titre" ref={titreRef}>{titre}</h1>
+      <p className="description" ref={descRef}>{description}</p>
+      </div>
     </div>
   );
 };

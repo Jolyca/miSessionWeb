@@ -1,0 +1,47 @@
+.Item {
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.image {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  display: block;
+  transition: filter .35s ease;
+}
+
+.titre {
+  position: absolute;
+  inset: 0;                      
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+  text-align: center;
+
+  color: #fff;
+  font-weight: 700;
+  font-size: 1.2rem;
+
+  opacity: 0;
+  z-index: 2;                     
+  transition: opacity .25s ease;
+  pointer-events: none;           
+}
+
+.Item::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0);
+  z-index: 1;                     
+  transition: background .25s ease;
+}
+
+.Item:hover .titre { opacity: 1; }
+.Item:hover::after { background: rgba(0,0,0,.45); }
+.Item:hover .image { filter: brightness(70%); }
+

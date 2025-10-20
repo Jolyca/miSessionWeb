@@ -4,15 +4,22 @@ body, html {
 
 .grille {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
   gap: 20px;
   padding: 20px;
 }
 
 .grille .image {
-  width: 400px;
-  height: 400px;        
+  width: 100%;
+  height: 350px;        
   object-fit: cover;    
   border-radius: 10px;
-  /* display: block; */
 }
+
+.titreGrille {
+  text-align: center;
+  font-size: 2rem;
+  margin: 40px 0 20px 0;
+  color: var(--orange);
+}
+

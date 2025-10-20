@@ -8,10 +8,19 @@ export const metadata = {
 
 const Grille = ({ projets }) => {
   return (
-    <div className="grille">
-      {projets.map(({ titre, image, id, slug }, i) => (
-        <Item url={`/projet/${slug}`} key={id} image={image?.url} titre={titre} />
-      ))}
+    <div>
+      <h1 className="titreGrille">Projets scolaires</h1>
+
+      <div className="grille">
+        {projets.map(({ titre, image, id, slug }) => (
+          <Item
+            url={`/projet/${slug}`}
+            key={id}
+            image={image?.url}
+            titre={titre}
+          />
+        ))}
+      </div>
     </div>
   );
 };
